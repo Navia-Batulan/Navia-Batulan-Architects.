@@ -1,0 +1,307 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #171717;
+    color: white;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 120px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    box-sizing: border-box;
+    border-bottom: 3px solid orange;
+}
+
+/* LOGO IMAGE */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 90PX;
+    height: 90px;
+    object-fit: contain;
+    max-width: none;
+    flex-shrink: 0;
+}
+
+.logo p {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: orange;
+}
+
+/* NAVIGATION */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 2px solid orange;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.nav-links li a:hover {
+    background: orange;
+    color: black;
+}
+
+/* ACTIVE */
+.nav-links li a.active {
+    background: orange;
+    color: black;
+}
+
+
+/* CONTACT BACKGROUND */
+.contact-container {
+    min-height: 85vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    padding: 45px 6%;
+    gap: 50px;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .78),
+            rgba(0, 0, 0, .78)),
+        url("nb1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* LEFT IMAGE */
+.contact-image {
+    height: 570px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.contact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.contact-image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* RIGHT CONTENT */
+.contact-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-content h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.contact-content h1 span {
+    color: #ff9500;
+}
+
+
+/* ORANGE LINE */
+.orange-line {
+    width: 65px;
+    height: 3px;
+    background: #ff9500;
+    margin: 25px auto;
+}
+
+
+/* DESCRIPTION */
+.description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #eeeeee;
+    max-width: 450px;
+    margin: auto;
+}
+
+
+/* SOCIAL ICONS */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.social-icons a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ff9500;
+    color: white;
+
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    background: white;
+    color: #ff9500;
+    transform: translateY(-5px);
+}
+
+
+/* CONTACT INFORMATION */
+.contact-info {
+    margin-top: 25px;
+}
+
+.contact-info h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    color: #ff9500;
+}
+
+.contact-info p {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER */
+footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-top: 3px solid #ff9500;
+    font-size: 13px;
+}
+
+footer span {
+    color: #ff9500;
+}
+
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+        gap: 25px;
+        background-attachment: scroll;
+    }
+
+    .contact-image {
+        height: 350px;
+    }
+
+    .contact-content {
+        padding: 20px 5px;
+    }
+
+    .contact-content h1 {
+        font-size: 38px;
+    }
+
+}
+
+/* CONTACT LINKS */
+a {
+    color: #FFD36A;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px rgba(255, 211, 106, 0.2);
+}
+
+/* HOVER EFFECT */
+a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+    text-shadow: 0 0 10px rgba(255, 211, 106, 0.7);
+}
+
+/* VISITED LINKS */
+a:visited {
+    color: #FFD36A;
+}
+
+/* CLICK EFFECT */
+a:active {
+    color: #E6A83A;
+}
